@@ -47,6 +47,8 @@ Here on GitHub I share the practical tools and side projects I build for leasing
 
 <div align="center">
 
-📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/ahmed89lotfy) · تواصل معي على LinkedIn
+📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/ahmed89lotfy)
+
+تواصل معي على [LinkedIn](https://www.linkedin.com/in/ahmed89lotfy)
 
 </div>
